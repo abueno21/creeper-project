@@ -1,14 +1,3 @@
-// ============================================================
-//  CREEPER MACHINE — P5.js + Teachable Machine
-//  Drop this sketch.js into a p5 project folder with index.html
-//  that loads p5, tfjs, and teachablemachine-image.
-//
-//  index.html needs these scripts BEFORE sketch.js:
-//  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
-//  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
-//  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
-// ============================================================
-
 const MODEL_URL = "https://teachablemachine.withgoogle.com/models/43prg9ZF6/";
 
 // ─── Teachable Machine State ────────────────────────────────
